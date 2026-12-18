@@ -6,8 +6,15 @@ if fail = LoadPackage("AutoDoc", "2022.07.10") then
 fi;
 
 AutoDoc(rec(
-    autodoc := true,
+    scaffold := rec(
+        TitlePage := false,
+        includes := [
+            "intro.xml",
+            "openmath.xml",
+            "extend.xml",
+        ],
+        bib := "manual",
+    ),
+    autodoc := false,
     extract_examples := true,
-    gapdoc := rec( main := "manual.xml", ),
-    scaffold := rec( MainPage := false, TitlePage := false ),
 ));
