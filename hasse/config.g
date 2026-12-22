@@ -25,7 +25,7 @@ BROWSER_COMMAND := "open"; # "netscape-navigator";
 # http://www.koders.com/java/fid92C29A57EB2099CDDB9FBFC932F7AD969D97CE8B.aspx
 SERVLET := "http://dev.camel.math.ca/hasse_diagram/servlet/HasseDiagramServlet";
 # see also "Constructing Mathlets using JavaMath" by Alan Cooper, Stephen Linton
-# and Andrew Solomon: http://mathdl.maa.org/mathDL/55/?pa=content&sa=viewDocument&nodeId=485
+# and Andrew Solomon: https://web.archive.org/web/20100714050009/http://mathdl.maa.org/mathDL/55/?pa=content&sa=viewDocument&nodeId=485
 # and JavaMath at http://sourceforge.net/project/showfiles.php?group_id=12766
 
 
