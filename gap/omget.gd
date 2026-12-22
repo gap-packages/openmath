@@ -35,7 +35,7 @@
 ##  is used.
 ##  <P/>
 ##  This may be used to retrieve objects from a file. In the following
-##  example we demonsrate reading the same content in binary and XML
+##  example we demonstrate reading the same content in binary and XML
 ##  formats using the test files supplied with the package (the package
 ##  autodetects whether binary or XML encoding is used):
 ##  <Example>

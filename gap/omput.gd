@@ -92,7 +92,7 @@ OpenMathXMLWriterType    := NewType( OpenMathWritersFamily,
 ##  <Ref BookName="scscp" Oper="InputOutputTCPStream" Label="for server" />).
 ##  <P/>
 ##  The second version does the same but without &lt;OMOBJ> 
-##  tags, what may be useful for assembling complex &OpenMath; objects.
+##  tags, which may be useful for assembling complex &OpenMath; objects.
 ##  <Example>
 ##  <![CDATA[
 ##  gap> g := [[1,2],[1,0]];;
@@ -181,7 +181,7 @@ DeclareOperation("OMPut", [IsOpenMathWriter, IsObject ]);
 ##  </OMOBJ>
 ##  ]]>
 ##  </Example>
-##  Cyclotomics may be encoded in different ways dependently on their properties:
+##  Cyclotomics may be encoded in different ways depending on their properties:
 ##  <Example>
 ##  <![CDATA[
 ##  gap> OMPrint( 1-2*E(4) );      
@@ -438,12 +438,12 @@ OMIndent := 0;
 ##  <Description>
 ##  <Ref Func="OMPlainString" /> wraps the string into a &GAP; object of a
 ##  special kind called an &OpenMath; plain string. Internally such object is
-##  represented as a string, but <Ref Func="OMPutObject" /> threat it in a
+##  represented as a string, but <Ref Func="OMPutObject" /> treats it in a
 ##  different way: instead of converting it into a &lt;OMSTR> object, an
 ##  &OpenMath; plain string will be plainly substituted into the output (this
 ##  explains its name) without decorating it with &lt;OMSTR> tags. 
 ##  <P/>
-##  It is assumed that &OpenMath; plain string contains valid &OpenMath; code;
+##  It is assumed that an &OpenMath; plain string contains valid &OpenMath; code;
 ##  no actual validation is performed during its creation. Such functionality
 ##  may be useful to compose some &OpenMath; code at the &GAP; level to
 ##  communicate it to the other system, in particular, to send there symbols

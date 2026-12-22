@@ -127,7 +127,7 @@
 ## 10.0.4 (2009-05-26)
 
 * Added official symbols semigroup4.automorphism_group and
-  semigroup4.homomorphism_by_generators, and and private
+  semigroup4.homomorphism_by_generators, and private
   monoid1.monoid_by_generators, semigroup1.semigroup_by_generators,
   transform1.transformation to support two-sided conversion of
   transformations, transformation semigroups and their automorphism groups;
@@ -179,7 +179,7 @@ of major updates is below:
 * Better organising of handling private CDs/symbols:
   - created directory 'openmath/private' to store implementations of our
     private CDs and private/experimental symbols (this is also the place where
-    users may put their code if they will need to addsupport for their own
+    users may put their code if they will need to add support for their own
     private CDs)
   - moved to 'openmath/private/private.{g,gi}' code for algnums and cas CDs
     and for private symbols groups1.group_by_generators,
@@ -189,7 +189,7 @@ of major updates is below:
 
 * multiple rearrangements of declaring and assigning global variables and
   moving of reading *.g files from read.g to init.g to fix errors when
-  OpenMath is loaded as required package from other package.
+  OpenMath is loaded as required package from another package.
 
 * Converted the manual into GAPDoc format and extended it.
 
@@ -251,9 +251,9 @@ in the meantime:
     OpenMath objects.
 
 * file pkg/openmath/gap/omget.g
-  - Now OMGetObject doesn't hang any more when OpenMath object is
+  - Now OMGetObject doesn't hang any more when an OpenMath object is
     not retrieved.
-  - Now OMGetObject closes the files that is has opened.
+  - Now OMGetObject closes the files that it has opened.
   - Modified also to avoid using a new temporary directory for
     each call of OMGetObject.
 
@@ -283,7 +283,7 @@ in the meantime:
   - Removed the outdated stuff
 
 * file pkg/openmath/read.g
-  - Now the is clearly indiceted which is the interdependence
+  - Now it is clearly indicated which is the interdependence
     of the files in the package.
   - Reads the file pkg/openmath/gap/new.g above.
   - Moved reading of \*.gd files to file init.g
@@ -295,7 +295,7 @@ in the meantime:
   - Provided a test file.
 
 * file pkg/openmath/doc/openmath.msk
-  - Fixed the examples, to make them to look exactly like in GAP.
+  - Fixed the examples, to make them look exactly like in GAP.
 
 * file pkg/openmath/README (this file)
   - Updated, added more information and the list of

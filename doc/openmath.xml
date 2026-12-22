@@ -43,7 +43,7 @@ gap> OMPrint(x^2+y);
 </OMOBJ>
 ]]></Log>
 Indeed, now when another polynomial will be printed, it will belong to a
-ring with a different identifier (despite &GAP; will be able to perform
+ring with a different identifier (although &GAP; will be able to perform
 arithmetical operations on these polynomials like when they belong to the
 same ground ring):
 <Log><![CDATA[
@@ -78,8 +78,8 @@ gap> OMPrint(x+1);
 ]]></Log>
 Thus, the warning means that it is not guaranteed that the polynomial ring
 will have the same identifier <C>&lt;OMA id="polyring..." ></C> when
-another or same polynomial from this ring will be printed next time.
-If this may constitute a problem, for example, if a list of polynomial
+another or the same polynomial from this ring will be printed next time.
+If this may constitute a problem, for example, if a list of polynomials
 is being exchanged with another system and it is crucial that all of
 them will belong to the same ring, then such ring must be created
 explicitly and then <C>SetOpenMathDefaultPolynomialRing</C> must be
@@ -172,11 +172,11 @@ writing them to a stream in the XML or binary &OpenMath;
 <P/>
 Such setup makes it possible to re-use the same stream for both binary 
 and XML &OpenMath; communication, using different &OpenMath; writers 
-in different calls. It also allows to re-use most of the high-level
+in different calls. It also allows one to re-use most of the high-level
 code for &GAP; to &OpenMath; conversion, having separate methods for
 generating binary and XML &OpenMath; only for low-level output 
-(&OpenMath; tags and basic objects). This makes easier adding support 
-to new mathematical objects and private content dictionaries as described 
+(&OpenMath; tags and basic objects). This makes it easier to add support 
+for new mathematical objects and private content dictionaries as described 
 in Chapter <Ref Chap="ExtendingOpenMath"/> since it does not require 
 changing the low-level functionality.
 <P/>

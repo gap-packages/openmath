@@ -12,14 +12,14 @@ applications.
 
 This manual describes:
 <List>
-<Item>how to view &OpenMath; representation of an object;</Item>
-<Item>how to read &OpenMath; object from stream or write it to stream for the
+<Item>how to view the &OpenMath; representation of an object;</Item>
+<Item>how to read an &OpenMath; object from a stream or write it to a stream for the
 purposes of exchange with another &OpenMath;-enabled application;</Item> 
 <Item>how to find which objects can be converted to/from &OpenMath; using this package;</Item> 
 <Item>how to extend the package to support private &OpenMath; content dictionaries.</Item>
 </List>
 
-For the detailed information about &OpenMath; standard and content dictionaries 
+For detailed information about the &OpenMath; standard and content dictionaries 
 see the &OpenMath; homepage <URL>https://www.openmath.org</URL>.
 <P/>
 
@@ -34,7 +34,7 @@ Using the &SCSCP; package, &GAP; can communicate locally or remotely with any
 other &OpenMath;-enabled &SCSCP;-compliant application which may be not only 
 another computer algebra system but also another instance of the &GAP; system
 or even, for example, an external C/C++ or Java application. Such communication
-will go into a seamless manner with the &GAP;/&OpenMath; conversion going in the
+will go in a seamless manner with the &GAP;/&OpenMath; conversion going in the
 background.
 </Section>
 
