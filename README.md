@@ -14,7 +14,7 @@ Software Foundation; either version 2 of the License, or (at your option) any
 later version. See the FSF's own site <https://www.gnu.org/licenses/gpl.html>
 for the details.
 
-The installation of the package is standard: for details, see GAP reference
+The installation of the package is standard: for details, see the GAP reference
 manual, chapter "GAP Packages" (and if you don't have write access to the
 Gap installation, type in GAP "?GAP root directory" to see another relevant
 part of the manual).

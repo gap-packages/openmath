@@ -9,7 +9,7 @@ The &OpenMath; package supports such basic &OpenMath; objects
 as integers ( &lt;OMI> ), character strings ( &lt;OMSTR> ) and
 variables ( &lt;OMVAR> ). Besides that, it supports a number
 of &OpenMath; content dictionaries (some of them only partially,
-dependently on their relevance to &GAP;). 
+depending on their relevance to &GAP;). 
 
 To see which symbols from which content dictionaries are supported
 for the conversion from &OpenMath; to &GAP;, explore the global record
@@ -37,7 +37,7 @@ rec(
 
 <C>OMsymRecord</C> contains all symbols for which conversion from 
 &OpenMath; to &GAP; is supported except some special symbols related
-with errors and special procedures from the &SCSCP; package which
+to errors and special procedures from the &SCSCP; package which
 are treated separately. 
 <P/>
 
@@ -81,8 +81,8 @@ gap> OMPrint( [ [1..10], ZmodnZObj(2,6), (1,2) ] );
 </OMOBJ>
 ]]></Example>
 
-The package is in the continuous development and will support even more symbols in the future.
-In the meantime, if you will have any requests for the support for particular symbols, please
+The package is in continuous development and will support even more symbols in the future.
+In the meantime, if you have any requests for the support for particular symbols, please
 contact Olexandr Konovalov.
 
 </Section>
@@ -92,7 +92,7 @@ contact Olexandr Konovalov.
 
 There is also a way for the user to extend the package adding support for private
 and experimental CDs or separate symbols. We allocated the directory <File>openmath/private</File>
-for this purposes, and currently it contain the file <File>private.g</File> for conversions
+for this purpose, and currently it contains the file <File>private.g</File> for conversions
 from &OpenMath; to &GAP; and the file <File>private.gi</File> for conversions from &GAP;
 to &OpenMath; for some symbols from private CDs contained in the <File>openmath/cds</File> directory.
 <P/>
@@ -122,11 +122,11 @@ and their automorphism groups.
 
 The file <File>private.g</File> is loaded from <File>openmath/gap/new.g</File>, 
 and the <File>private.gi</File> is loaded from <File>openmath/gap/read.g</File>.
-If the user would like to add own code, this may be done either by adding it
+If the user would like to add their own code, this may be done either by adding it
 to these files or by placing additional files in <File>openmath/private</File>
-directory and load them similarly to <File>private.g</File> and <File>private.gi</File>.
+directory and loading them similarly to <File>private.g</File> and <File>private.gi</File>.
 
-We will welcome user's contributions in the form of the code to support existing content
+We will welcome users' contributions in the form of the code to support existing content
 dictionaries from the &OpenMath; web site or private content dictionaries, if they may
 be interesting for a wider community.
 
